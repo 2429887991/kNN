@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp -O3 -DNDEBUG CMakeFiles/parallel.dir/examples/parallel.cpp.o -o ../../bin/examples/core/parallel  -Wl,-rpath,/star/pan/pzq/knn/openfhe-development-1.1.2/build/lib ../../lib/libOPENFHEcore.so.1.1.2 -fopenmp

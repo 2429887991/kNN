@@ -1,0 +1,3 @@
+/star/pan/pzq/iMEHP-kNN/build/CMakeFiles/knn.dir
+/star/pan/pzq/iMEHP-kNN/build/CMakeFiles/edit_cache.dir
+/star/pan/pzq/iMEHP-kNN/build/CMakeFiles/rebuild_cache.dir

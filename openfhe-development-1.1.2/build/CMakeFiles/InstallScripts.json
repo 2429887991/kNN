@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/cmake_install.cmake",
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/src/core/cmake_install.cmake",
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/src/pke/cmake_install.cmake",
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/src/binfhe/cmake_install.cmake",
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/third-party/google-benchmark/cmake_install.cmake",
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/third-party/google-benchmark/src/cmake_install.cmake",
+		"/star/pan/pzq/knn/openfhe-development-1.1.2/build/benchmark/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

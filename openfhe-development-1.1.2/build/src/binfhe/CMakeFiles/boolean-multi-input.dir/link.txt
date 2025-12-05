@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp -O3 -DNDEBUG "CMakeFiles/boolean-multi-input.dir/examples/boolean-multi-input.cpp.o" -o ../../bin/examples/binfhe/boolean-multi-input  -Wl,-rpath,/star/pan/pzq/knn/openfhe-development-1.1.2/build/lib ../../lib/libOPENFHEbinfhe.so.1.1.2 ../../lib/libOPENFHEcore.so.1.1.2 -fopenmp

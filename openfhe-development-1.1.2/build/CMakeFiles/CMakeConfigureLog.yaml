@@ -1,0 +1,1822 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      The system is: Linux - 6.8.0-85-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/4.0.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/4.0.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_65299/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_65299.dir/build.make CMakeFiles/cmTC_65299.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y'
+        Building C object CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -c /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_65299.dir/'
+         /usr/lib/gcc/x86_64-linux-gnu/11/cc1 -quiet -v -imultiarch x86_64-linux-gnu /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_65299.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cch8TMAc.s
+        GNU C17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/../../../../x86_64-linux-gnu/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         .
+         /usr/lib/gcc/x86_64-linux-gnu/11/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        GNU C17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 4011c2103cba78949d7e02d0f0047a3d
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_65299.dir/'
+         as -v --64 -o CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o /tmp/cch8TMAc.s
+        GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_65299
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_65299.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_65299' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_65299.'
+         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwkvhv8.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_65299 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 11.4.0
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwkvhv8.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_65299 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.38
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_65299' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_65299.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -o cmTC_65299
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:191 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [.]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/11/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        skipping relative include dir [.]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/11/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/11/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/11/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_65299/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_65299.dir/build.make CMakeFiles/cmTC_65299.dir/build]
+        ignore line: [gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Q6lr9Y']
+        ignore line: [Building C object CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -c /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_65299.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/cc1 -quiet -v -imultiarch x86_64-linux-gnu /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_65299.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cch8TMAc.s]
+        ignore line: [GNU C17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/../../../../x86_64-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ .]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 4011c2103cba78949d7e02d0f0047a3d]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_65299.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o /tmp/cch8TMAc.s]
+        ignore line: [GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_65299]
+        ignore line: [/home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_65299.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_65299' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_65299.']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwkvhv8.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_65299 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccwkvhv8.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_65299] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L.] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 11.4.0]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwkvhv8.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_65299 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_65299.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11] ==> [/usr/lib/gcc/x86_64-linux-gnu/11]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/11;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:270 (cmake_determine_linker_id)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.38
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e214d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e214d.dir/build.make CMakeFiles/cmTC_e214d.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc'
+        Building CXX object CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -c /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e214d.dir/'
+         /usr/lib/gcc/x86_64-linux-gnu/11/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_e214d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc6sVw5V.s
+        GNU C++17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/11"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/../../../../x86_64-linux-gnu/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        ignoring nonexistent directory "/home/star/openfhe/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         .
+         /usr/include/c++/11
+         /usr/include/x86_64-linux-gnu/c++/11
+         /usr/include/c++/11/backward
+         /usr/lib/gcc/x86_64-linux-gnu/11/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        GNU C++17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 6c87588fc345655b93b8c25f48f88886
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e214d.dir/'
+         as -v --64 -o CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc6sVw5V.s
+        GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_e214d
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e214d.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e214d' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e214d.'
+         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccVoPvNU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e214d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 11.4.0
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccVoPvNU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e214d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.38
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e214d' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e214d.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_e214d
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:191 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [.]
+          add: [/usr/include/c++/11]
+          add: [/usr/include/x86_64-linux-gnu/c++/11]
+          add: [/usr/include/c++/11/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/11/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        skipping relative include dir [.]
+        collapse include dir [/usr/include/c++/11] ==> [/usr/include/c++/11]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/11] ==> [/usr/include/x86_64-linux-gnu/c++/11]
+        collapse include dir [/usr/include/c++/11/backward] ==> [/usr/include/c++/11/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/11/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/11/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/11;/usr/include/x86_64-linux-gnu/c++/11;/usr/include/c++/11/backward;/usr/lib/gcc/x86_64-linux-gnu/11/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e214d/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_e214d.dir/build.make CMakeFiles/cmTC_e214d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Y60vIc']
+        ignore line: [Building CXX object CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -c /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e214d.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_e214d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc6sVw5V.s]
+        ignore line: [GNU C++17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/11"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/11/../../../../x86_64-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [ignoring nonexistent directory "/home/star/openfhe/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ .]
+        ignore line: [ /usr/include/c++/11]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/11]
+        ignore line: [ /usr/include/c++/11/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++17 (Ubuntu 11.4.0-1ubuntu1~22.04.2) version 11.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 6c87588fc345655b93b8c25f48f88886]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e214d.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc6sVw5V.s]
+        ignore line: [GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_e214d]
+        ignore line: [/home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e214d.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e214d' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e214d.']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccVoPvNU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e214d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccVoPvNU.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_e214d] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L.] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 11.4.0]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccVoPvNU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e214d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_e214d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11] ==> [/usr/lib/gcc/x86_64-linux-gnu/11]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/11;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:270 (cmake_determine_linker_id)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:26 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.38
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:318 (check_include_file)"
+      - "CMakeLists.txt:269 (check_type_size)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-G0eHN8"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-G0eHN8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-G0eHN8'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0dd32/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0dd32.dir/build.make CMakeFiles/cmTC_0dd32.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-G0eHN8”
+        Building C object CMakeFiles/cmTC_0dd32.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  -o CMakeFiles/cmTC_0dd32.dir/CheckIncludeFile.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-G0eHN8/CheckIncludeFile.c
+        Linking C executable cmTC_0dd32
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0dd32.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  CMakeFiles/cmTC_0dd32.dir/CheckIncludeFile.c.o -o cmTC_0dd32
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-G0eHN8”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:319 (check_include_file)"
+      - "CMakeLists.txt:269 (check_type_size)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5qApvu"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5qApvu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5qApvu'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_213fc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_213fc.dir/build.make CMakeFiles/cmTC_213fc.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5qApvu”
+        Building C object CMakeFiles/cmTC_213fc.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  -o CMakeFiles/cmTC_213fc.dir/CheckIncludeFile.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5qApvu/CheckIncludeFile.c
+        Linking C executable cmTC_213fc
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_213fc.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  CMakeFiles/cmTC_213fc.dir/CheckIncludeFile.c.o -o cmTC_213fc
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5qApvu”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:320 (check_include_file)"
+      - "CMakeLists.txt:269 (check_type_size)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-XDWer2"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-XDWer2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-XDWer2'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_37b8a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_37b8a.dir/build.make CMakeFiles/cmTC_37b8a.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-XDWer2”
+        Building C object CMakeFiles/cmTC_37b8a.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  -o CMakeFiles/cmTC_37b8a.dir/CheckIncludeFile.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-XDWer2/CheckIncludeFile.c
+        Linking C executable cmTC_37b8a
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_37b8a.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  CMakeFiles/cmTC_37b8a.dir/CheckIncludeFile.c.o -o cmTC_37b8a
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-XDWer2”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:212 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:339 (__check_type_size_impl)"
+      - "CMakeLists.txt:269 (check_type_size)"
+    checks:
+      - "Check size of __int128"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-f18v38"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-f18v38"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_INT128"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-f18v38'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f929b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f929b.dir/build.make CMakeFiles/cmTC_f929b.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-f18v38”
+        Building C object CMakeFiles/cmTC_f929b.dir/INT128.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  -o CMakeFiles/cmTC_f929b.dir/INT128.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-f18v38/INT128.c
+        Linking C executable cmTC_f929b
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f929b.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  CMakeFiles/cmTC_f929b.dir/INT128.c.o -o cmTC_f929b
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-f18v38”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:212 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckTypeSize.cmake:339 (__check_type_size_impl)"
+      - "CMakeLists.txt:270 (check_type_size)"
+    checks:
+      - "Check size of uint64_t"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-FsQ4xx"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-FsQ4xx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_INT64"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-FsQ4xx'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f1643/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f1643.dir/build.make CMakeFiles/cmTC_f1643.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-FsQ4xx”
+        Building C object CMakeFiles/cmTC_f1643.dir/INT64.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  -o CMakeFiles/cmTC_f1643.dir/INT64.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-FsQ4xx/INT64.c
+        Linking C executable cmTC_f1643
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1643.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2  CMakeFiles/cmTC_f1643.dir/INT64.c.o -o cmTC_f1643
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-FsQ4xx”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:250 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:557 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:444 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_32345/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_32345.dir/build.make CMakeFiles/cmTC_32345.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv”
+        Building C object CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp -o CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv/OpenMPTryFlag.c
+        Linking C executable cmTC_32345
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32345.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
+        Reading specs from /usr/lib/gcc/x86_64-linux-gnu/11/libgomp.spec
+        COLLECT_GCC_OPTIONS='-Wall' '-Werror' '-O3' '-D' 'OPENFHE_VERSION=1.1.2' '-D' 'MATHBACKEND=4' '-fopenmp' '-v' '-o' 'cmTC_32345' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_32345.'
+         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/cc0zeTSf.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_32345 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-Wall' '-Werror' '-O3' '-D' 'OPENFHE_VERSION=1.1.2' '-D' 'MATHBACKEND=4' '-fopenmp' '-v' '-o' 'cmTC_32345' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_32345.'
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp -v CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o -o cmTC_32345
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv”
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:294 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:557 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:444 (find_package)"
+    message: |
+      Parsed C OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_32345/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_32345.dir/build.make CMakeFiles/cmTC_32345.dir/build]
+        ignore line: [gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv”]
+        ignore line: [Building C object CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o]
+        ignore line: [/usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp -o CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-tz6irv/OpenMPTryFlag.c]
+        ignore line: [Linking C executable cmTC_32345]
+        ignore line: [/home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32345.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
+        ignore line: [Reading specs from /usr/lib/gcc/x86_64-linux-gnu/11/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-Wall' '-Werror' '-O3' '-D' 'OPENFHE_VERSION=1.1.2' '-D' 'MATHBACKEND=4' '-fopenmp' '-v' '-o' 'cmTC_32345' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_32345.']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/cc0zeTSf.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_32345 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadend.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc0zeTSf.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_32345] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L.] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..]
+          arg [CMakeFiles/cmTC_32345.dir/OpenMPTryFlag.c.o] ==> ignore
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11] ==> [/usr/lib/gcc/x86_64-linux-gnu/11]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> [/usr/lib]
+        implicit libs: [gomp;gcc;gcc_s;pthread;c;gcc;gcc_s]
+        implicit objs: []
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/11;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:250 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:557 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:444 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_04f77/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_04f77.dir/build.make CMakeFiles/cmTC_04f77.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd”
+        Building CXX object CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp -o CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd/OpenMPTryFlag.cpp
+        Linking CXX executable cmTC_04f77
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_04f77.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
+        Reading specs from /usr/lib/gcc/x86_64-linux-gnu/11/libgomp.spec
+        COLLECT_GCC_OPTIONS='-Wall' '-Werror' '-O3' '-D' 'OPENFHE_VERSION=1.1.2' '-Wno-parentheses' '-D' 'MATHBACKEND=4' '-fopenmp' '-v' '-o' 'cmTC_04f77' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_04f77.'
+         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccllTwjF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_04f77 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-Wall' '-Werror' '-O3' '-D' 'OPENFHE_VERSION=1.1.2' '-Wno-parentheses' '-D' 'MATHBACKEND=4' '-fopenmp' '-v' '-o' 'cmTC_04f77' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_04f77.'
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp -v CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o -o cmTC_04f77
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd”
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:294 (message)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:557 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:444 (find_package)"
+    message: |
+      Parsed CXX OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_04f77/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_04f77.dir/build.make CMakeFiles/cmTC_04f77.dir/build]
+        ignore line: [gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd”]
+        ignore line: [Building CXX object CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o]
+        ignore line: [/usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp -o CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-8p8Obd/OpenMPTryFlag.cpp]
+        ignore line: [Linking CXX executable cmTC_04f77]
+        ignore line: [/home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_04f77.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 11.4.0-1ubuntu1~22.04.2' --with-bugurl=file:///usr/share/doc/gcc-11/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-11 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-11-2Y5pKs/gcc-11-11.4.0/debian/tmp-gcn/usr --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.2) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:./:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
+        ignore line: [Reading specs from /usr/lib/gcc/x86_64-linux-gnu/11/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-Wall' '-Werror' '-O3' '-D' 'OPENFHE_VERSION=1.1.2' '-Wno-parentheses' '-D' 'MATHBACKEND=4' '-fopenmp' '-v' '-o' 'cmTC_04f77' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_04f77.']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccllTwjF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_04f77 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L. -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/11/crtoffloadend.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccllTwjF.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_04f77] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L.] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..]
+          arg [CMakeFiles/cmTC_04f77.dir/OpenMPTryFlag.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11] ==> [/usr/lib/gcc/x86_64-linux-gnu/11]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gomp;gcc_s;gcc;pthread;c;gcc_s;gcc]
+        implicit objs: []
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/11;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:491 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:631 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:444 (find_package)"
+    description: "Detecting C OpenMP version"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-w8GJDC"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-w8GJDC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_SPECTEST_C_"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-w8GJDC'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bb165/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_bb165.dir/build.make CMakeFiles/cmTC_bb165.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-w8GJDC”
+        Building C object CMakeFiles/cmTC_bb165.dir/OpenMPCheckVersion.c.o
+        /usr/bin/cc   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp -o CMakeFiles/cmTC_bb165.dir/OpenMPCheckVersion.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-w8GJDC/OpenMPCheckVersion.c
+        Linking C executable cmTC_bb165
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bb165.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp CMakeFiles/cmTC_bb165.dir/OpenMPCheckVersion.c.o -o cmTC_bb165
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-w8GJDC”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:491 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindOpenMP.cmake:631 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:444 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-gVZekD"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-gVZekD"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-gVZekD'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_66465/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_66465.dir/build.make CMakeFiles/cmTC_66465.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-gVZekD”
+        Building CXX object CMakeFiles/cmTC_66465.dir/OpenMPCheckVersion.cpp.o
+        /usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp -o CMakeFiles/cmTC_66465.dir/OpenMPCheckVersion.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-gVZekD/OpenMPCheckVersion.cpp
+        Linking CXX executable cmTC_66465
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_66465.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp CMakeFiles/cmTC_66465.dir/OpenMPCheckVersion.cpp.o -o cmTC_66465
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-gVZekD”
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:154 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_STD_CXX11"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-IZwGqb"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-IZwGqb"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_STD_CXX11"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-IZwGqb'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fddd3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_fddd3.dir/build.make CMakeFiles/cmTC_fddd3.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-IZwGqb'
+        Building CXX object CMakeFiles/cmTC_fddd3.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_STD_CXX11  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11   -std=c++11 -o CMakeFiles/cmTC_fddd3.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-IZwGqb/src.cxx
+        Linking CXX executable cmTC_fddd3
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fddd3.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11 CMakeFiles/cmTC_fddd3.dir/src.cxx.o -o cmTC_fddd3
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-IZwGqb'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:160 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WALL"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-b0Cpqc"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-b0Cpqc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WALL"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-b0Cpqc'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_18a45/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_18a45.dir/build.make CMakeFiles/cmTC_18a45.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-b0Cpqc'
+        Building CXX object CMakeFiles/cmTC_18a45.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WALL  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall   -Wall -o CMakeFiles/cmTC_18a45.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-b0Cpqc/src.cxx
+        Linking CXX executable cmTC_18a45
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_18a45.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall CMakeFiles/cmTC_18a45.dir/src.cxx.o -o cmTC_18a45
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-b0Cpqc'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:161 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WEXTRA"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-eiQjRI"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-eiQjRI"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-eiQjRI'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6b58c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6b58c.dir/build.make CMakeFiles/cmTC_6b58c.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-eiQjRI'
+        Building CXX object CMakeFiles/cmTC_6b58c.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WEXTRA  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra   -Wextra -o CMakeFiles/cmTC_6b58c.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-eiQjRI/src.cxx
+        Linking CXX executable cmTC_6b58c
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6b58c.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra CMakeFiles/cmTC_6b58c.dir/src.cxx.o -o cmTC_6b58c
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-eiQjRI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:162 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHADOW"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-oc7kxJ"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-oc7kxJ"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-oc7kxJ'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_16cef/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_16cef.dir/build.make CMakeFiles/cmTC_16cef.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-oc7kxJ'
+        Building CXX object CMakeFiles/cmTC_16cef.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHADOW  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow   -Wshadow -o CMakeFiles/cmTC_16cef.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-oc7kxJ/src.cxx
+        Linking CXX executable cmTC_16cef
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_16cef.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow CMakeFiles/cmTC_16cef.dir/src.cxx.o -o cmTC_16cef
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-oc7kxJ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:163 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WERROR"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-EmB7aw"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-EmB7aw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WERROR"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-EmB7aw'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d4466/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d4466.dir/build.make CMakeFiles/cmTC_d4466.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-EmB7aw'
+        Building CXX object CMakeFiles/cmTC_d4466.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WERROR  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Werror   -Werror -o CMakeFiles/cmTC_d4466.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-EmB7aw/src.cxx
+        Linking CXX executable cmTC_d4466
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4466.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Werror CMakeFiles/cmTC_d4466.dir/src.cxx.o -o cmTC_d4466
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-EmB7aw'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:168 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-zQGvtS"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-zQGvtS"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-zQGvtS'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_11066/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_11066.dir/build.make CMakeFiles/cmTC_11066.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-zQGvtS'
+        Building CXX object CMakeFiles/cmTC_11066.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSUGGEST_OVERRIDE  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override   -Wsuggest-override -o CMakeFiles/cmTC_11066.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-zQGvtS/src.cxx
+        Linking CXX executable cmTC_11066
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_11066.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override CMakeFiles/cmTC_11066.dir/src.cxx.o -o cmTC_11066
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-zQGvtS'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:170 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-V5f4GX"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-V5f4GX"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-V5f4GX'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bffaf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_bffaf.dir/build.make CMakeFiles/cmTC_bffaf.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-V5f4GX'
+        Building CXX object CMakeFiles/cmTC_bffaf.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic   -pedantic -o CMakeFiles/cmTC_bffaf.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-V5f4GX/src.cxx
+        Linking CXX executable cmTC_bffaf
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bffaf.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic CMakeFiles/cmTC_bffaf.dir/src.cxx.o -o cmTC_bffaf
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-V5f4GX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:171 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5CQTvZ"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5CQTvZ"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5CQTvZ'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4b7e0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4b7e0.dir/build.make CMakeFiles/cmTC_4b7e0.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5CQTvZ'
+        Building CXX object CMakeFiles/cmTC_4b7e0.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC_ERRORS  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors   -pedantic-errors -o CMakeFiles/cmTC_4b7e0.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5CQTvZ/src.cxx
+        Linking CXX executable cmTC_4b7e0
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4b7e0.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors CMakeFiles/cmTC_4b7e0.dir/src.cxx.o -o cmTC_4b7e0
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-5CQTvZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:172 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-nBJCZy"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-nBJCZy"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-nBJCZy'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0456e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0456e.dir/build.make CMakeFiles/cmTC_0456e.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-nBJCZy'
+        Building CXX object CMakeFiles/cmTC_0456e.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHORTEN_64_TO_32  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32   -Wshorten-64-to-32 -o CMakeFiles/cmTC_0456e.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-nBJCZy/src.cxx
+        c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+        c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+        gmake[1]: *** [CMakeFiles/cmTC_0456e.dir/build.make:81: CMakeFiles/cmTC_0456e.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-nBJCZy'
+        gmake: *** [Makefile:134: cmTC_0456e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:173 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-INSfAk"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-INSfAk"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_FSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-INSfAk'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c3530/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c3530.dir/build.make CMakeFiles/cmTC_c3530.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-INSfAk'
+        Building CXX object CMakeFiles/cmTC_c3530.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_FSTRICT_ALIASING  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing   -fstrict-aliasing -o CMakeFiles/cmTC_c3530.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-INSfAk/src.cxx
+        Linking CXX executable cmTC_c3530
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c3530.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing CMakeFiles/cmTC_c3530.dir/src.cxx.o -o cmTC_c3530
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-INSfAk'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:176 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-YqZxE1"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-YqZxE1"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-YqZxE1'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_05484/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_05484.dir/build.make CMakeFiles/cmTC_05484.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-YqZxE1'
+        Building CXX object CMakeFiles/cmTC_05484.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations   -Wno-deprecated-declarations -o CMakeFiles/cmTC_05484.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-YqZxE1/src.cxx
+        Linking CXX executable cmTC_05484
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_05484.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations CMakeFiles/cmTC_05484.dir/src.cxx.o -o cmTC_05484
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-YqZxE1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:184 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-2lOGOP"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-2lOGOP"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-2lOGOP'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c0da0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c0da0.dir/build.make CMakeFiles/cmTC_c0da0.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-2lOGOP'
+        Building CXX object CMakeFiles/cmTC_c0da0.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated   -Wno-deprecated -o CMakeFiles/cmTC_c0da0.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-2lOGOP/src.cxx
+        Linking CXX executable cmTC_c0da0
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c0da0.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated CMakeFiles/cmTC_c0da0.dir/src.cxx.o -o cmTC_c0da0
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-2lOGOP'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:193 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-H5qX8P"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-H5qX8P"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-H5qX8P'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2d2ac/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2d2ac.dir/build.make CMakeFiles/cmTC_2d2ac.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-H5qX8P'
+        Building CXX object CMakeFiles/cmTC_2d2ac.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSTRICT_ALIASING  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing   -Wstrict-aliasing -o CMakeFiles/cmTC_2d2ac.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-H5qX8P/src.cxx
+        Linking CXX executable cmTC_2d2ac
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2d2ac.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing CMakeFiles/cmTC_2d2ac.dir/src.cxx.o -o cmTC_2d2ac
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-H5qX8P'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:198 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WD654"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-ZO1ygV"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-ZO1ygV"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WD654"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-ZO1ygV'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_16f2c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_16f2c.dir/build.make CMakeFiles/cmTC_16f2c.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-ZO1ygV'
+        Building CXX object CMakeFiles/cmTC_16f2c.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WD654  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  -wd654   -wd654 -o CMakeFiles/cmTC_16f2c.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-ZO1ygV/src.cxx
+        c++: error: unrecognized command-line option '-wd654'
+        c++: error: unrecognized command-line option '-wd654'
+        gmake[1]: *** [CMakeFiles/cmTC_16f2c.dir/build.make:81: CMakeFiles/cmTC_16f2c.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-ZO1ygV'
+        gmake: *** [Makefile:134: cmTC_16f2c/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:199 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9KZCJT"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9KZCJT"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WTHREAD_SAFETY"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9KZCJT'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c8e21/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c8e21.dir/build.make CMakeFiles/cmTC_c8e21.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9KZCJT'
+        Building CXX object CMakeFiles/cmTC_c8e21.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WTHREAD_SAFETY  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  -Wthread-safety   -Wthread-safety -o CMakeFiles/cmTC_c8e21.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9KZCJT/src.cxx
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        gmake[1]: *** [CMakeFiles/cmTC_c8e21.dir/build.make:81: CMakeFiles/cmTC_c8e21.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9KZCJT'
+        gmake: *** [Makefile:134: cmTC_c8e21/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "third-party/google-benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "third-party/google-benchmark/CMakeLists.txt:250 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_COVERAGE"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9lipqv"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9lipqv"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_COVERAGE"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9lipqv'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_be0cb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_be0cb.dir/build.make CMakeFiles/cmTC_be0cb.dir/build
+        gmake[1]: Entering directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9lipqv'
+        Building CXX object CMakeFiles/cmTC_be0cb.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_COVERAGE  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  --coverage   --coverage -o CMakeFiles/cmTC_be0cb.dir/src.cxx.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9lipqv/src.cxx
+        Linking CXX executable cmTC_be0cb
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_be0cb.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  --coverage CMakeFiles/cmTC_be0cb.dir/src.cxx.o -o cmTC_be0cb
+        gmake[1]: Leaving directory '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-9lipqv'
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "third-party/google-benchmark/cmake/CXXFeatureCheck.cmake:51 (try_run)"
+      - "third-party/google-benchmark/CMakeLists.txt:279 (cxx_feature_check)"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_df072/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_df072.dir/build.make CMakeFiles/cmTC_df072.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        Building CXX object CMakeFiles/cmTC_df072.dir/std_regex.cpp.o
+        /usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  -o CMakeFiles/cmTC_df072.dir/std_regex.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/std_regex.cpp
+        Linking CXX executable cmTC_df072
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_df072.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  CMakeFiles/cmTC_df072.dir/std_regex.cpp.o -o cmTC_df072
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "third-party/google-benchmark/cmake/CXXFeatureCheck.cmake:51 (try_run)"
+      - "third-party/google-benchmark/CMakeLists.txt:280 (cxx_feature_check)"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_GNU_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0c5c8/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0c5c8.dir/build.make CMakeFiles/cmTC_0c5c8.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        Building CXX object CMakeFiles/cmTC_0c5c8.dir/gnu_posix_regex.cpp.o
+        /usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  -o CMakeFiles/cmTC_0c5c8.dir/gnu_posix_regex.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/gnu_posix_regex.cpp
+        /star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/gnu_posix_regex.cpp:1:10: fatal error: gnuregex.h: 没有那个文件或目录
+            1 | #include <gnuregex.h>
+              |          ^~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_0c5c8.dir/build.make:81：CMakeFiles/cmTC_0c5c8.dir/gnu_posix_regex.cpp.o] 错误 1
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        gmake: *** [Makefile:134：cmTC_0c5c8/fast] 错误 2
+        
+      exitCode: 2
+    runResult:
+      variable: "RUN_HAVE_GNU_POSIX_REGEX"
+      cached: true
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "third-party/google-benchmark/cmake/CXXFeatureCheck.cmake:51 (try_run)"
+      - "third-party/google-benchmark/CMakeLists.txt:281 (cxx_feature_check)"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fc21d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_fc21d.dir/build.make CMakeFiles/cmTC_fc21d.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        Building CXX object CMakeFiles/cmTC_fc21d.dir/posix_regex.cpp.o
+        /usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  -o CMakeFiles/cmTC_fc21d.dir/posix_regex.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/posix_regex.cpp
+        Linking CXX executable cmTC_fc21d
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fc21d.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  CMakeFiles/cmTC_fc21d.dir/posix_regex.cpp.o -o cmTC_fc21d
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "third-party/google-benchmark/cmake/CXXFeatureCheck.cmake:51 (try_run)"
+      - "third-party/google-benchmark/CMakeLists.txt:290 (cxx_feature_check)"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3d4df/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3d4df.dir/build.make CMakeFiles/cmTC_3d4df.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        Building CXX object CMakeFiles/cmTC_3d4df.dir/steady_clock.cpp.o
+        /usr/bin/c++   -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  -o CMakeFiles/cmTC_3d4df.dir/steady_clock.cpp.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/steady_clock.cpp
+        Linking CXX executable cmTC_3d4df
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3d4df.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -Wno-parentheses -DMATHBACKEND=4 -fopenmp  -std=c++11  -Wall  -Wextra  -Wshadow  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wstrict-aliasing  CMakeFiles/cmTC_3d4df.dir/steady_clock.cpp.o -o cmTC_3d4df
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeTmp”
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindThreads.cmake:97 (check_c_source_compiles)"
+      - "/home/star/.local/lib/python3.10/site-packages/cmake/data/share/cmake-4.0/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "third-party/google-benchmark/CMakeLists.txt:293 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Lwp4bd"
+      binary: "/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Lwp4bd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp"
+      CMAKE_EXE_LINKER_FLAGS: " "
+      CMAKE_MODULE_PATH: "/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake/Modules;/star/pan/pzq/knn/openfhe-development-1.1.2/third-party/google-benchmark/cmake"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Lwp4bd'
+        
+        Run Build Command(s): /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4de66/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4de66.dir/build.make CMakeFiles/cmTC_4de66.dir/build
+        gmake[1]: 进入目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Lwp4bd”
+        Building C object CMakeFiles/cmTC_4de66.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp  -o CMakeFiles/cmTC_4de66.dir/src.c.o -c /star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Lwp4bd/src.c
+        Linking C executable cmTC_4de66
+        /home/star/.local/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4de66.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Werror -O3  -DOPENFHE_VERSION=1.1.2 -DMATHBACKEND=4 -fopenmp  CMakeFiles/cmTC_4de66.dir/src.c.o -o cmTC_4de66
+        gmake[1]: 离开目录“/star/pan/pzq/knn/openfhe-development-1.1.2/build/CMakeFiles/CMakeScratch/TryCompile-Lwp4bd”
+        
+      exitCode: 0
+...
